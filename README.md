@@ -25,12 +25,12 @@ Series are groups of posts that build on each other. Start here if you want cont
     <td>A user watches their ride get rejected again and again, while on the other side a driver mid-ride is interrupted by new requests—revealing how Rapido’s real-time signals create frustration for users and unsafe distractions for drivers</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series/Grocery%20Comparator%20Agent.md">Building an Agentic AI Grocery Assistant: Comparing Quick Commerce Prices Through WhatsApp</a></td>
+    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series/Grocery%20Comparator%20Agent.md">Building an Agentic AI Grocery Assistant: Comparing Quick Commerce Prices Through WhatsApp -  but failing </a></td>
     <th>3</th>
     <td>Multiple quick commerce apps, hours in comparing prices, more storage system taken up and a broken flow of ordering online. Save time when an agent does it with conversational skills on whatsapp. Get real time prices of your daily grocery grouped by popular quick-commerce apps</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series Designing%20an%20AI%20Workflow%20for%20Duplicate%20Issue%20Detection.md">Building an AI News Engine: From URLs to Organised Events
+    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series Designing%20an%20AI%20Workflow%20for%20Duplicate%20Issue%20Detection.md">Building an AI Engine: From URLs to Organised Events
     </a></td>
     <th>3</th>
     <td>When a constant stream of information in one of our popular product modules began demanding excessive manual effort, we built an AI engine that reduced it by 98%. However, in solving the efficiency problem, we overlooked a critical requirement: AI evaluation to measure output quality and reliability.</td>
