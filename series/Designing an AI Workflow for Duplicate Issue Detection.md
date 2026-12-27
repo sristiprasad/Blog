@@ -16,7 +16,7 @@ This series documents how this workflow was designed, the role of different LLMs
 
 ## Posts in This Series
 
-1. <u>[An opportunity we saw, with AI with seized]()</u> Why manual bulletin publishing and duplicate events became a problem, and the opportunity to automate the entire journey from a URL to an organised events.
+1. <u>[An opportunity we saw, with AI we seized]()</u> Why manual bulletin publishing and duplicate events became a problem, and the opportunity to automate the entire journey from a URL to an organised events.
 
 2. <u>[Designing the Lambda Engine: Workflow, AI Decisions, and Automation]()</u> How the two engines work, where different Gemini models come in, how bulletins are understood, and how the system decides whether to create a new event or append a bulletin to an existing one.
 
