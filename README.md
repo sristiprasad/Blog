@@ -30,10 +30,10 @@ Series are groups of posts that build on each other. Start here if you want cont
     <td>Multiple quick commerce apps, hours in comparing prices, more storage system taken up and a broken flow of ordering online. Save time when an agent does it with conversational skills on whatsapp. Get real time prices of your daily grocery grouped by popular quick-commerce apps</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series Designing%20an%20AI%20Workflow%20for%20Duplicate%20Issue%20Detection.md">Designing an AI workflow for duplicate ticket detection
+    <td><a href="https://github.com/sristiprasad/Blog/blob/main/series Designing%20an%20AI%20Workflow%20for%20Duplicate%20Issue%20Detection.md">Building an AI News Engine: From URLs to Organised Events
     </a></td>
     <th>3</th>
-    <td>High volumes of support tickets, same underlying issues, duplication, repeated effort, and an unorganised support workflow. Built an AI-powered workflow that identifies probable existing issues, uses semantic matching to detect duplicates, and routes ambiguous cases for human review.</td>
+    <td>When a constant stream of information in one of our popular product modules began demanding excessive manual effort, we built an AI engine that reduced it by 98%. However, in solving the efficiency problem, we overlooked a critical requirement: AI evaluation to measure output quality and reliability.</td>
   </tr>
 </table>
 <hr>
