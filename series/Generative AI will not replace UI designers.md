@@ -1,4 +1,4 @@
-# Series: Generative AI will not replace UI designers
+# Series: How I created India themed tic-tac-toe game
 
 <p align="center">
   <img 
