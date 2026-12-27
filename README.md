@@ -35,6 +35,7 @@ Series are groups of posts that build on each other. Start here if you want cont
     <th>3</th>
     <td>When a constant stream of information in one of our popular product modules began demanding excessive manual effort, we built an AI engine that reduced it by 98%. However, in solving the efficiency problem, we overlooked a critical requirement: AI evaluation to measure output quality and reliability.</td>
   </tr>
+  <tr>
 </table>
 <hr>
 
@@ -96,4 +97,5 @@ Series are groups of posts that build on each other. Start here if you want cont
     <td><a href="https://github.com/sristiprasad/Blog/blob/main/Posts/The%20Working%20Prototype%20and%20What's%20Next.md">The Working Prototype and What's Next</td>
     <td>Building an Agentic AI Grocery Assistant: Comparing Quick Commerce Prices Through WhatsApp</td>
     </tr>
+    <tr>
 </table>
