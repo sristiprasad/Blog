@@ -92,5 +92,5 @@ The opportunity was to combine both approaches rather than force AI into every p
 ## TLDR - Visual flow diagram (<i> Conceptual illustration, not the actual technical architecture </i>)
 
 <p>
-  <img src="" width="350">
+  <img src="https://raw.githubusercontent.com/sristiprasad/Blog/main/Artifacts/IMG_7831.PNG" width="350">
 </p>
