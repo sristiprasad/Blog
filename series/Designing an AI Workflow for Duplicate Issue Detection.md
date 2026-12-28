@@ -1,18 +1,12 @@
 # Series: Building an AI Engine: From URLs to Organised Events
 
-One of our popular product modules on platform - call it Lambda deals with a constant stream of information. Every day, we source new bulletins on acquisitions, funding rounds, partnerships, leadership changes, product launches, and much more.
+A business intelligence platform deals with a constant stream of information. As this volume grows, collecting and publishing articles is only part of the challenge. Understanding what they report, identifying related developments, and organising them correctly requires significant manual effort.
 
-But publishing these bulletins on Lambda, at scale is not just about collecting them. It is about understanding what each bulletin is reporting, identifying the companies involved, and recognising when multiple bulletins are actually talking about the same happening.
+We saw an opportunity to rethink this workflow using AI.
 
-This was a challenge in Lambda's workflow.
+The idea was simple: what if a system could take a source URL, understand its contents, prepare it for publishing, and connect it to an existing event or create a new one?
 
-Our business teams had to manually read these sources, fill in their details, publish them, and group related bulletins under the right events. As their volume increased, we saw two problems. Publishing depended heavily on manual effort, and the same real-world happening could appear as multiple separate events.
-
-The opportunity was to build a workflow that could take a source URL, understand its contents, identify the bulletin type, publish it, and connect it to an existing event or create a new one. Thats when we leveraged AI to solve this bottleneck.
-
-Instead of manually executing every step, the idea was to let AI handle the work that required understanding and let backend systems handle the predictable operations.
-
-This series documents how this workflow was designed, the role of different LLMs, the decisions behind the automation, and the limitations that in hindsight needed attention.
+This series explores how we approached this problem, the product decisions behind the automation, how we used AI, and the limitations that became important learning opportunities.
 
 ## Posts in This Series
 
