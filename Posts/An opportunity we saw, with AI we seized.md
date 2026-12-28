@@ -22,36 +22,29 @@ But maintaining this relationship manually was becoming increasingly difficult.
 ### 1. The same development was appearing multiple times
 
 Information about a particular development rarely arrives all at once.
-
 One publication might report it today, another might follow up tomorrow, and a third might add more details a few days later.
 
 When each incoming article was handled independently, there was a possibility of creating a new event instead of associating it with an existing one.
 
-Over time, this resulted in duplicate entries across the platform.
-
-For users, this meant cluttered search results, repetitive updates, and a less organised experience.
+Over time, this resulted in duplicate entries across the platform. For users, this meant cluttered search results, repetitive updates, and a less organised experience.
 
 ### 2. Processing every article required manual effort
 
-There was another bottleneck.
+This was another bottleneck.
 
-Before information could be published and organised, someone from the team had to read each article, understand its context, and prepare the information needed by the platform.
+Before information could be published and organised, someone from the team had to read each article, comprehend, and fill in the details.
 
-As the volume of incoming information grew, so did the repetitive work.
-
-This also created an operational dependency. The speed and scale of publishing were closely tied to how much the team could manually process.
+As the volume of incoming information grew, so did the repetitive work- creating an operational dependency. The speed and scale of publishing were closely tied to how much the team could manually process.
 
 The larger problem was becoming clear: **We needed a system that could understand incoming information and organise it with significantly less manual intervention.**
 
 ## The Opportunity: Let the System Understand Information
 
-The opportunity wasn't just to automate one repetitive task.
+The opportunity wasn't just to automate one repetitive task. It was to rethink the entire workflow.
 
-It was to rethink the entire workflow.
+What if a team member could simply provide a source link, and the system could comprehend content, prepare it for publishing, and organise it alongside related information already available on the platform?
 
-What if a team member could simply provide a source link, and the system could understand the content, prepare it for publishing, and organise it alongside related information already available on the platform?
-
-This could reduce repetitive work, improve consistency, and allow the platform to handle a growing volume of information without increasing manual effort at the same pace.
+This could reduce repetitive work, improve consistency, and allow the platform to handle a growing volume of information without increasing manual effort.
 
 ## The Solution: Two Connected AI Capabilities
 
@@ -92,5 +85,5 @@ The opportunity was to combine both approaches rather than force AI into every p
 ## TLDR - Visual flow diagram (<i> Conceptual illustration, not the actual technical architecture </i>)
 
 <p>
-  <img src="https://raw.githubusercontent.com/sristiprasad/Blog/main/Artifacts/IMG_7831.PNG" width="350">
+  <img src="https://raw.githubusercontent.com/sristiprasad/Blog/main/Artifacts/IMG_7831.PNG" width="500">
 </p>
